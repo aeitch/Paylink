@@ -1,67 +1,50 @@
-# PayLink Solutions
+# PayLink — Payment Links Dashboard
 
-A modern fintech payment platform that enables businesses to create and manage payment links with ease.
+**Repository type:** Frontend demonstration  
+**Maintained by:** [AEITCH](https://www.aeitch.com)
 
-## Features
+## Overview
 
-- **Payment Link Generation**: Create secure, shareable payment links in seconds
-- **Dashboard Analytics**: Track payments, conversion rates, and revenue in real-time
-- **Multiple Payment Methods**: Support for cards, bank transfers, and digital wallets
-- **Instant Settlements**: Fast fund transfers to your bank account
-- **Developer-Friendly**: RESTful APIs for seamless integration
+A dashboard concept for businesses that create and share payment links.
 
-## Tech Stack
+## Scope of this repository
 
-- **Frontend**: React 18, TypeScript, Vite
-- **Styling**: Tailwind CSS, shadcn/ui
-- **Routing**: React Router DOM
-- **Charts**: Recharts
-- **State Management**: TanStack Query
+This repository contains a frontend demonstration only. It was prepared to present the product concept, user experience and core workflows, and it runs entirely on sample data.
 
-## Getting Started
+The production system, including its backend services, integrations, infrastructure and client data, was delivered under a non-disclosure agreement (NDA). For that reason it is not published here, and any names, figures or results shown in the interface are illustrative.
 
-### Prerequisites
+## Demonstrated capabilities
 
-- Node.js 18+ 
-- npm or yarn
+- Create and share payment links
+- Payments and conversion charts
+- Payment method settings
+- Developer and API pages
 
-### Installation
+## Demo technology stack
+
+The technologies below apply to this demonstration only. The production system was built on a separate, client-specific architecture and technology stack, which is covered by the NDA and is not represented by this repository.
+
+- React 18 with TypeScript, built with Vite
+- Tailwind CSS and shadcn/ui
+- Recharts
+
+## Running the demo locally
+
+Prerequisites: Node.js 18 or later and npm.
 
 ```bash
-# Clone the repository
-git clone <repository-url>
-
-# Navigate to the project directory
-cd paylink-solutions
-
-# Install dependencies
 npm install
-
-# Start the development server
 npm run dev
 ```
 
-The app will be available at `http://localhost:5173`
+The demo is then available at http://localhost:5173.
 
-## Project Structure
+## Confidentiality
 
-```
-src/
-├── components/
-│   ├── layout/      # Header, Footer
-│   └── ui/          # Reusable UI components
-├── pages/           # Route pages
-├── hooks/           # Custom React hooks
-└── lib/             # Utilities
-```
+No client source code, credentials, personal data or proprietary business logic is included in this repository. Questions about the full engagement can be directed to AEITCH and will be answered within the limits of the applicable NDA.
 
-## Available Scripts
+## About AEITCH
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
+AEITCH is a DevOps, cloud and software engineering company that designs, builds and operates software for startups and enterprises. Alongside client work, the team builds and runs its own products, including [ParkKaro](https://parkkaro.pk).
 
-## License
-
-MIT License
+To discuss a similar project, visit [www.aeitch.com](https://www.aeitch.com).
